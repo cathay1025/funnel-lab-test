@@ -1,0 +1,7 @@
+.demo-banner{position:fixed;inset:0 0 auto;min-height:32px;z-index:100;background:#fff3db;color:#604321;padding:6px 16px;font-size:12px;text-align:center;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+.demo-banner a{color:#734512;text-decoration:underline;white-space:nowrap}
+.canvas-workspace{padding-top:80px}.workspace-header{top:32px}.canvas-workspace .sidebar{top:80px}.canvas-workspace .inspector{top:80px}
+@media(max-width:700px){.demo-banner{font-size:10px;gap:3px;padding:3px 6px}.workspace-brand>span{display:none}}
+@media print{.demo-banner{display:none}}
+
+.canvas-workspace .sidebar.mobile-open{top:80px}

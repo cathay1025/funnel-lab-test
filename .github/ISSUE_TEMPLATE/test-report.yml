@@ -1,0 +1,23 @@
+name: 測試問題回報
+description: 請描述操作位置、步驟與結果
+title: '[測試] '
+body:
+  - type: textarea
+    attributes:
+      label: 操作位置與重現步驟
+      placeholder: 例如：報名表下方新增通知 → 選 LINE → 拖到另一張卡片的 N
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 預期與實際結果
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 電腦與瀏覽器
+      placeholder: MacBook／Chrome
+  - type: textarea
+    attributes:
+      label: 截圖或補充
+      description: 請勿上傳密碼、個資、正式客戶資料；需要畫布備份請私下交給測試負責人。
